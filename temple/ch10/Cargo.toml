@@ -1,0 +1,25 @@
+[package]
+name = "ch10"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第10章 集合类型
+
+[[bin]]
+name = "vec_basics"
+path = "vec_basics.rs"
+
+[[bin]]
+name = "hashmap_basics"
+path = "hashmap_basics.rs"
+
+[[bin]]
+name = "hashset_ops"
+path = "hashset_ops.rs"
+
+[[bin]]
+name = "wordfreq_top5"
+path = "wordfreq_top5.rs"
+
+[dependencies]

@@ -1,0 +1,30 @@
+[package]
+name = "ch22"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第22章 线程与并发基础
+# 5 个样例：spawn/join / move 闭包 / Arc+Mutex 共享计数 / 并行求和实战 / 扩展(Instant耗时+abort)
+
+[[bin]]
+name = "spawn_join"
+path = "spawn_join.rs"
+
+[[bin]]
+name = "move_closure"
+path = "move_closure.rs"
+
+[[bin]]
+name = "arc_mutex_share"
+path = "arc_mutex_share.rs"
+
+[[bin]]
+name = "parallel_sum"
+path = "parallel_sum.rs"
+
+[[bin]]
+name = "thread_ext"
+path = "thread_ext.rs"
+
+[dependencies]

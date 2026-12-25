@@ -1,0 +1,18 @@
+[package]
+name = "ch01"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第1章 快速上手：Cargo 与工具链
+# 运行: cargo run -p ch01 --bin <样例名>
+
+[[bin]]
+name = "hello_world"
+path = "hello_world.rs"
+
+[[bin]]
+name = "toolchain_meta"
+path = "toolchain_meta.rs"
+
+[dependencies]

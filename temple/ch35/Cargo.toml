@@ -1,0 +1,21 @@
+[package]
+name = "ch35"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第35章 统计 / FFI / Python 互操作
+# 说明：PyO3 部分需要本机 Python 环境且产物为 .so/.pyd，
+# 自动化验证只覆盖 statrs 统计分布与 C FFI（生产集成另起工作流）。
+
+[[bin]]
+name = "stat_distributions"
+path = "stat_distributions.rs"
+
+[[bin]]
+name = "c_ffi_sim"
+path = "c_ffi_sim.rs"
+
+[dependencies]
+statrs = "0.19"
+rand = "0.10"

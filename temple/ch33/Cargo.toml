@@ -1,0 +1,23 @@
+[package]
+name = "ch33"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第33章 数据并行：rayon 与 rayon 线程池
+
+[[bin]]
+name = "parallel_fold_reduce"
+path = "parallel_fold_reduce.rs"
+
+[[bin]]
+name = "monte_carlo_pi"
+path = "monte_carlo_pi.rs"
+
+[[bin]]
+name = "par_iter_map"
+path = "par_iter_map.rs"
+
+[dependencies]
+rayon = "1.12"
+rand = "0.10"

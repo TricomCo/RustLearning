@@ -1,0 +1,29 @@
+[package]
+name = "ch12"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第12章 泛型
+
+[[bin]]
+name = "generic_fn"
+path = "generic_fn.rs"
+
+[[bin]]
+name = "generic_struct"
+path = "generic_struct.rs"
+
+[[bin]]
+name = "turbofish"
+path = "turbofish.rs"
+
+[[bin]]
+name = "const_generic"
+path = "const_generic.rs"
+
+[[bin]]
+name = "monomorph_demo"
+path = "monomorph_demo.rs"
+
+[dependencies]

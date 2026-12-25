@@ -1,0 +1,33 @@
+[package]
+name = "ch08"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第8章 结构体、枚举与模式匹配
+
+[[bin]]
+name = "struct_basics"
+path = "struct_basics.rs"
+
+[[bin]]
+name = "impl_methods"
+path = "impl_methods.rs"
+
+[[bin]]
+name = "enum_message"
+path = "enum_message.rs"
+
+[[bin]]
+name = "option_result"
+path = "option_result.rs"
+
+[[bin]]
+name = "match_exhaustive"
+path = "match_exhaustive.rs"
+
+[[bin]]
+name = "student_system"
+path = "student_system.rs"
+
+[dependencies]

@@ -1,0 +1,43 @@
+[package]
+name = "ch29"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第 29 章 综合实战：进销存 REST API
+# 分层结构：src/lib.rs 聚合 db/models/auth/store 模块，bin 样例引用 lib
+
+[lib]
+name = "ch29"
+path = "src/lib.rs"
+
+[[bin]]
+name = "db_init"
+path = "db_init.rs"
+
+[[bin]]
+name = "auth_flow_demo"
+path = "auth_flow.rs"
+
+[[bin]]
+name = "product_crud"
+path = "product_crud.rs"
+
+[[bin]]
+name = "sell_transaction"
+path = "sell_transaction.rs"
+
+[[bin]]
+name = "inventory_api"
+path = "inventory_api.rs"
+
+[dependencies]
+axum = "0.8"
+tokio = { version = "1", features = ["full"] }
+tower = { version = "0.5", features = ["util"] }
+sqlx = { version = "0.9", features = ["runtime-tokio", "sqlite"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+jsonwebtoken = { version = "12", features = ["rust_crypto"] }
+bcrypt = "0.19"
+anyhow = "1"

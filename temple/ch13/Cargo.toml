@@ -1,0 +1,29 @@
+[package]
+name = "ch13"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第13章 trait与常用标准trait
+
+[[bin]]
+name = "trait_basics"
+path = "trait_basics.rs"
+
+[[bin]]
+name = "derive_demo"
+path = "derive_demo.rs"
+
+[[bin]]
+name = "display_debug"
+path = "display_debug.rs"
+
+[[bin]]
+name = "trait_bound"
+path = "trait_bound.rs"
+
+[[bin]]
+name = "shape_area"
+path = "shape_area.rs"
+
+[dependencies]

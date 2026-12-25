@@ -1,0 +1,29 @@
+[package]
+name = "ch03"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第3章 函数与控制流
+
+[[bin]]
+name = "functions"
+path = "functions.rs"
+
+[[bin]]
+name = "statement_expression"
+path = "statement_expression.rs"
+
+[[bin]]
+name = "if_expr"
+path = "if_expr.rs"
+
+[[bin]]
+name = "loops"
+path = "loops.rs"
+
+[[bin]]
+name = "practical_check"
+path = "practical_check.rs"
+
+[dependencies]

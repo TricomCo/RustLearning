@@ -1,0 +1,18 @@
+[package]
+name = "ch04"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第4章 猜数字 CLI（首次引入第三方依赖 rand）
+
+[[bin]]
+name = "guessing_game"
+path = "guessing_game.rs"
+
+[[bin]]
+name = "guessing_full"
+path = "guessing_full.rs"
+
+[dependencies]
+rand = "0.10"

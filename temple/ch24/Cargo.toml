@@ -1,0 +1,29 @@
+[package]
+name = "ch24"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第 24 章 锁、互斥体与原子操作深度
+
+[[bin]]
+name = "mutex_basic"
+path = "mutex_basic.rs"
+
+[[bin]]
+name = "poisoning"
+path = "poisoning.rs"
+
+[[bin]]
+name = "deadlock_prevent"
+path = "deadlock_prevent.rs"
+
+[[bin]]
+name = "rwlock_cache"
+path = "rwlock_cache.rs"
+
+[[bin]]
+name = "atomic_ledger"
+path = "atomic_ledger.rs"
+
+[dependencies]

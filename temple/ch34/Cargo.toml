@@ -1,0 +1,19 @@
+[package]
+name = "ch34"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第34章 论文级绘图：plotters
+
+[[bin]]
+name = "line_svg"
+path = "line_svg.rs"
+
+[[bin]]
+name = "scatter_heatmap"
+path = "scatter_heatmap.rs"
+
+[dependencies]
+plotters = { version = "0.3.7", features = ["svg_backend", "bitmap_backend"] }
+nalgebra = "0.35"

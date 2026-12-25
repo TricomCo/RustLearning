@@ -1,0 +1,34 @@
+[package]
+name = "ch18"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第18章 单元测试与文档测试
+# 提供 lib（文档测试 + 公共 API）与多个演示 bin（单元测试），tests/ 集成测试
+
+[lib]
+name = "ch18"
+path = "lib.rs"
+
+[[bin]]
+name = "test_basics"
+path = "test_basics.rs"
+
+[[bin]]
+name = "should_panic"
+path = "should_panic.rs"
+
+[[bin]]
+name = "test_private"
+path = "test_private.rs"
+
+[[bin]]
+name = "wordcount_tests"
+path = "wordcount_tests.rs"
+
+[[bin]]
+name = "doc_test_demo"
+path = "doc_test_demo.rs"
+
+[dependencies]

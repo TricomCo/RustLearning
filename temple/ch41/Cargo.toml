@@ -1,0 +1,22 @@
+[package]
+name = "ch41"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第41章 图论与组合计算（petgraph）
+
+[[bin]]
+name = "graph_traverse"
+path = "graph_traverse.rs"
+
+[[bin]]
+name = "shortest_path"
+path = "shortest_path.rs"
+
+[[bin]]
+name = "mst_scc"
+path = "mst_scc.rs"
+
+[dependencies]
+petgraph = "0.8"

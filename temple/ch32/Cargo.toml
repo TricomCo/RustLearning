@@ -1,0 +1,26 @@
+[package]
+name = "ch32"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第32章 线性代数实战：nalgebra
+
+[[bin]]
+name = "matrix_basics"
+path = "matrix_basics.rs"
+
+[[bin]]
+name = "solve_linear"
+path = "solve_linear.rs"
+
+[[bin]]
+name = "eigen_svd"
+path = "eigen_svd.rs"
+
+[[bin]]
+name = "lstsq_pca"
+path = "lstsq_pca.rs"
+
+[dependencies]
+nalgebra = "0.35"

@@ -1,0 +1,29 @@
+[package]
+name = "ch23"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第 23 章 消息传递：mpsc 与 channel
+
+[[bin]]
+name = "one_channel"
+path = "one_channel.rs"
+
+[[bin]]
+name = "multi_sender"
+path = "multi_sender.rs"
+
+[[bin]]
+name = "command_protocol"
+path = "command_protocol.rs"
+
+[[bin]]
+name = "sync_backpressure"
+path = "sync_backpressure.rs"
+
+[[bin]]
+name = "pipeline_chat"
+path = "pipeline_chat.rs"
+
+[dependencies]

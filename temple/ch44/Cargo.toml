@@ -1,0 +1,16 @@
+[package]
+name = "ch44"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第44章 GPUI：GPU 加速界面开发
+# 注：真实 gpui 是 Zed 团队的 git 依赖且 API 快速迭代，无法在纯 CI 环境
+# 编译运行；故本章样例用纯 Rust 实现其核心"状态驱动(保留模式)UI"概念，
+# 与 gpui 的 Model/View/Element/notify 链路一一对应，可独立验证。
+
+[[bin]]
+name = "retained_ui"
+path = "retained_ui.rs"
+
+[dependencies]

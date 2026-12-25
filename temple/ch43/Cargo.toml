@@ -1,0 +1,17 @@
+[package]
+name = "ch43"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第43章 微分拓扑核心工具：流形/切空间/绕数
+
+[[bin]]
+name = "winding_number"
+path = "winding_number.rs"
+
+[[bin]]
+name = "sphere_tangent"
+path = "sphere_tangent.rs"
+
+[dependencies]

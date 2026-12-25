@@ -1,0 +1,30 @@
+[package]
+name = "ch25"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第 25 章 Tokio 与异步编程
+
+[[bin]]
+name = "async_basic"
+path = "async_basic.rs"
+
+[[bin]]
+name = "concurrent_join"
+path = "concurrent_join.rs"
+
+[[bin]]
+name = "spawn_tasks"
+path = "spawn_tasks.rs"
+
+[[bin]]
+name = "spawn_blocking"
+path = "spawn_blocking.rs"
+
+[[bin]]
+name = "fetch_timeout"
+path = "fetch_timeout.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }

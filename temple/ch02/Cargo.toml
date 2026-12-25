@@ -1,0 +1,29 @@
+[package]
+name = "ch02"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第2章 变量与基础类型
+
+[[bin]]
+name = "int_types"
+path = "int_types.rs"
+
+[[bin]]
+name = "overflow"
+path = "overflow.rs"
+
+[[bin]]
+name = "float_bool_char"
+path = "float_bool_char.rs"
+
+[[bin]]
+name = "shadowing"
+path = "shadowing.rs"
+
+[[bin]]
+name = "tuple_array"
+path = "tuple_array.rs"
+
+[dependencies]

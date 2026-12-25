@@ -1,0 +1,19 @@
+[package]
+name = "ch42"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第42章 计算拓扑 TDA：持续同调（Persistent Homology）
+
+[[bin]]
+name = "h0_clustering"
+path = "h0_clustering.rs"
+
+[[bin]]
+name = "barcode_h0"
+path = "barcode_h0.rs"
+
+[dependencies]
+petgraph = "0.8"
+rand = "0.10"

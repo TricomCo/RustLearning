@@ -1,0 +1,19 @@
+# --- Rust ---
+/target/
+**/target/
+**/*.rs.bk
+Cargo.lock.orig
+
+# --- 构建/日志噪声 ---
+*.log
+tokens.txt
+
+# --- 编辑器 / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- 系统文件 ---
+Thumbs.db
+.DS_Store

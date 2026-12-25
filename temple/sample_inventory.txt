@@ -1,0 +1,211 @@
+﻿ch01/hello_world.rs: //! 样例：Hello, world! 与 println! 家族
+ch01/toolchain_meta.rs: //! 样例：读懂 Cargo 元信息与编译期常量
+ch02/float_bool_char.rs: //! 样例：浮点数 · 布尔 · 字符（第 2.3 节）
+ch02/int_types.rs: //! 样例：整数类型全览 · 字面量 · 显式转换（第 2.2/2.5 节）
+ch02/overflow.rs: //! 样例：整数溢出 —— debug panic vs release 回绕（第 2.2.3 节）
+ch02/shadowing.rs: //! 样例：遮蔽 shadowing vs mut（第 2.5.2 节）
+ch02/tuple_array.rs: //! 样例：元组与数组（第 2.4 节）
+ch03/functions.rs: //! 样例：函数定义 · 参数 · 返回值（第 3.1 节）
+ch03/if_expr.rs: //! 样例：if / else if / else —— 表达式可直接赋值（第 3.2 节）
+ch03/loops.rs: //! 样例：loop / while / for + break/continue/标签（第 3.3 节）
+ch03/practical_check.rs: //! 样例：实战 —— 温度换算器 + 九九乘法表（第 3 章实战任务）
+ch03/statement_expression.rs: //! 样例：语句 statement vs 表达式 expression（第 3.1.3 节）
+ch04/guessing_full.rs: //! 样例：猜数字完整版 —— 轮次计数 + 分数 + quit 早退（第 4 章实战任务）
+ch04/guessing_game.rs: //! 样例：猜数字基础版 —— read_line / trim / parse（第 4.2 节）
+ch05/copy_vs_move.rs: //! 样例：Copy 类型 vs Move 类型（第 5.2.3 / 5.3 节）
+ch05/memory_stack_heap.rs: //! 样例：栈与堆的内存模型（第 5.1 节）
+ch05/move_function.rs: //! 样例：函数传参与返回的所有权转移（第 5.3.4 节）
+ch05/pitfall8.rs: //! 样例：8 个必错片段 —— 用"能编译的正确版"镜像每个陷阱（第 5.6 节）
+ch05/return_ref_error.rs: //! 样例：返回引用的经典报错与修复（第 5 章实战第 8 题，正式解法在第 7 章）
+ch06/borrow_basics.rs: //! 样例：引用的本质 —— 只借不转移所有权（第 6.1 节）
+ch06/borrow_challenges.rs: //! 样例：实战挑战 —— 用借用重写第 5 章的"八必错"（第 6 章实战）
+ch06/dangle_guard.rs: //! 样例：悬垂引用 —— 编译器如何拒绝"返回已死值的引用"（第 6.4 节）
+ch06/immutable_borrow.rs: //! 样例：借用规则一 —— 任意多个不可变借用（第 6.2 节）
+ch06/mutable_borrow.rs: //! 样例：借用规则二 —— 同一时刻最多一个可变借用（第 6.3 节）
+ch07/elision.rs: //! 样例：生命周期省略规则（第 7.3 节）
+ch07/lifetime_pitfalls.rs: //! 样例：任务实战 —— 单词内引用与常见陷阱复盘（第 7 章实战）
+ch07/longest_basic.rs: //! 样例：生命周期为什么存在 —— longest 的悬垂问题（第 7.1/7.2 节）
+ch07/static_demo.rs: //! 样例：'static 生命周期（第 7.5 节）
+ch07/struct_lifetime.rs: //! 样例：结构体中的生命周期字段（第 7.4 节）
+ch08/enum_message.rs: //! 样例：携带数据的枚举 + match 绑定（第 8.3/8.5.2 节）
+ch08/impl_methods.rs: //! 样例：impl 块 —— 方法（&self / &mut self / self）与关联函数（第 8.2 节）
+ch08/match_exhaustive.rs: //! 样例：match 穷尽匹配、绑定与 if let/while let（第 8.5 节）
+ch08/option_result.rs: //! 样例：Option<T> 与 Result<T, E> —— 消灭 null 的两大神器（第 8.4 节）
+ch08/struct_basics.rs: //! 样例：结构体的定义、实例化与便捷初值语法（第 8.1 节）
+ch08/student_system.rs: //! 样例：实战 —— 学生信息管理系统（结构体 + 枚举 + match，第 8 章实战）
+ch09/main.rs: fn main() {
+ch09/slice_demo.rs: //! 样例：通用数组切片 &[T]（第 9.4 节）
+ch09/string_api.rs: //! 样例：实用字符串 API 巡礼（第 9.5 节）
+ch09/string_build.rs: //! 样例：字符串拼接三法（第 9.2 节）
+ch09/string_index.rs: //! 样例：String 为什么不能按索引取值（第 9.3 节）
+ch09/string_str.rs: //! 样例：String 与 &str —— 一个在堆、一个只是视图（第 9.1 节）
+ch09/word_count.rs: //! 样例：实战 —— 文本统计小程序（第 9 章实战任务）
+ch10/hashmap_basics.rs: //! 样例：HashMap 键值映射 —— 创建、读取、所有权、entry API（第 10.2 节）
+ch10/hashset_ops.rs: //! 样例：HashSet 集合 —— 基本操作与四种集合运算（第 10.3 节）
+ch10/main.rs: fn main() {
+ch10/vec_basics.rs: //! 样例：Vec 动态数组 —— 创建、取值、遍历、增删改查（第 10.1 节）
+ch10/wordfreq_top5.rs: //! 样例：实战 —— 词频统计 + 停用词过滤 + Top 5 输出（第 10.4 节）
+ch11/adapters.rs: //! 样例：迭代器适配器 —— map/filter/fold/collect（第 11.2 节）
+ch11/closure_capture.rs: //! 样例：闭包三种捕获方式 —— Fn / FnMut / FnOnce（第 11.3 节）
+ch11/iterator_basics.rs: //! 样例：Iterator 迭代器 —— 惰性求值与三种获取方式（第 11.1 节）
+ch11/main.rs: fn main() {
+ch11/stats_pipeline.rs: //! 样例：实战 —— 用迭代器统计和/均值/最大值/最小（第 11 章实战扩展）
+ch11/wordfreq_iter.rs: //! 样例：实战 —— 迭代器重写词频统计（与第 10 章对比，第 11 章实战任务）
+ch12/const_generic.rs: //! 样例：const 泛型 —— 值参与类型（第 12.4 节）
+ch12/generic_fn.rs: //! 样例：泛型函数 —— 与类型无关的复用（第 12.1 节）
+ch12/generic_struct.rs: //! 样例：泛型结构体与方法实现（第 12.1 节）
+ch12/main.rs: fn main() {
+ch12/monomorph_demo.rs: //! 样例：单态化 —— 泛型零成本的原因（第 12.3 节）
+ch12/turbofish.rs: //! 样例：turbofish ::<> —— 显式指定类型（第 12.2 节）
+ch13/derive_demo.rs: //! 样例：derive 派生宏 —— 一键获得常用能力（第 13.1.3 节）
+ch13/display_debug.rs: //! 样例：Display vs Debug —— 两种打印格式化（第 13.2 节）
+ch13/main.rs: fn main() {
+ch13/shape_area.rs: //! 样例：实战 —— Shape trait + derive + 泛型面积和（第 13 章实战任务）
+ch13/trait_basics.rs: //! 样例：trait —— 定义、实现与默认方法（第 13.1 节）
+ch13/trait_bound.rs: //! 样例：trait bound —— 泛型约束的三种写法（第 13.3 节）
+ch14/animal_sounds.rs: //! 样例：实战 —— 动物声音模拟器（多态版，第 14 章实战任务）
+ch14/dyn_box_why.rs: //! 样例：为什么 dyn 必须用 Box/& 包 —— 动态大小类型（第 14.2 节）
+ch14/impl_trait.rs: //! 样例：impl Trait —— 匿名具体类型返回（第 14.4 节）
+ch14/main.rs: fn main() {
+ch14/make_shape.rs: //! 样例：make_shape —— impl Trait 不能多分支返回不同型（第 14.4.1 节 E0308 教学）
+ch14/static_vs_dynamic.rs: //! 样例：静态多态 vs 动态多态（第 14.1 节）
+ch15/config_reader.rs: //! 样例：实战 —— 健壮的配置读取器（第 15 章实战任务）
+ch15/custom_error.rs: //! 样例：自定义错误类型 —— 手动 enum + Display + Error（第 15.5.1 节）
+ch15/error_propagation.rs: //! 样例：? 运算符 —— 最快的错误传播（第 15.2.3 节）
+ch15/main.rs: fn main() {
+ch15/result_basics.rs: //! 样例：Result —— match / 组合子 / 三种获值方式（第 15.1-15.2 节）
+ch15/unwrap_expect.rs: //! 样例：unwrap / expect / assert —— 何时用与何时别用（第 15.3-15.4 节）
+ch16/dir_ops.rs: //! 样例：目录操作 —— create_dir_all / read_dir / remove_dir_all（第 16.3 节）
+ch16/file_wordcount.rs: //! 样例：实战 —— 文件词频统计命令行工具（第 16 章实战任务）
+ch16/main.rs: fn main() {
+ch16/path_meta.rs: //! 样例：路径与元信息 —— Path / metadata（第 16.4 节）
+ch16/read_file.rs: //! 样例：读文件 —— read_to_string / read / BufReader 逐行（第 16.1 节）
+ch16/write_file.rs: //! 样例：写文件 —— fs::write / OpenOptions 追加 / BufWriter（第 16.2 节）
+ch17/main.rs: fn main() {
+ch17/mod_inline.rs: //! 样例：内联模块 —— 模块划分与 pub 可见性（第 17.2.1 节）
+ch17/reexport.rs: //! 样例：重新导出 pub use —— 打造扁平友好的 API（第 17.3.3 节）
+ch17/use_paths.rs: //! 样例：use 路径 —— 各种导入写法（第 17.3 节）
+ch17/visibility.rs: //! 样例：可见性层级 —— pub / pub(crate) / pub(super) / 私有（第 17.2.4 节）
+ch17/wordcount_modules.rs: //! 样例：实战 —— 第16章词频工具重构成三模块工程（第 17.5 节）
+ch18/doc_test_demo.rs: //! 样例：文档测试 —— 例子即测试（第 18.3 节）
+ch18/lib.rs: //! ch18 库：单元测试与文档测试的演示载体
+ch18/main.rs: fn main() {
+ch18/should_panic.rs: //! 样例：should_panic 与返回 Result 的测试（第 18.1.2 节）
+ch18/test_basics.rs: //! 样例：单元测试基础 —— #[test]、断言宏、测试模块组织（第 18.1/18.2 节）
+ch18/test_private.rs: //! 样例：测试私有函数 —— use super::* 白盒测试（第 18.4 节）
+ch18/wordcount_tests.rs: //! 样例：实战 —— 为词频统计写测试（第 18.5 节）
+ch19/box_basics.rs: //! 样例：Box<T> —— 堆上分配 + 递归类型（第 19.2 节）
+ch19/deref_drop.rs: //! 样例：Deref 与 Drop —— 智能指针的两根支柱（第 19.5 节）
+ch19/main.rs: fn main() {
+ch19/rc_refcell_tree.rs: //! 样例：实战 —— Rc<RefCell<T>> 二叉树共享可变节点（第 19.6 节）
+ch19/rc_shared.rs: //! 样例：Rc<T> —— 引用计数共享所有权（第 19.3 节）
+ch19/refcell_interior.rs: //! 样例：RefCell<T> —— 内部可变性（第 19.4 节）
+ch20/lib.rs: //! ch20 综合实战：待办应用核心库
+ch20/main.rs: fn main() {
+ch20/serde_roundtrip.rs: //! 样例：serde 序列化/反序列化基础（第 20.3 节）
+ch20/todo_cli.rs: //! 样例：完整 CLI —— clap 命令解析 + 待办增删改查 + 持久化（第 20.5 节）
+ch20/todo_ext.rs: //! 样例：扩展功能 —— 对齐输出 / 过滤 / 排序 / 统计（第 20 章扩展任务 1~4）
+ch20/todo_model.rs: //! 样例：模型层 —— TodoList 增删改查（第 20.3 节）
+ch20/todo_store.rs: //! 样例：存储层 —— JSON 文件持久化（第 20.4 节）
+ch21/cycle_leak.rs: //! 样例：Rc 循环引用导致内存泄漏（第 21.1 节）
+ch21/main.rs: fn main() {
+ch21/tree_attach.rs: //! 样例：实战 —— 用 Weak 建可安全释放的二叉树（第 21 章实战任务）
+ch21/tree_parent.rs: //! 样例：树的父指针 —— 父强子强，子指父用 Weak（第 21.3 节）
+ch21/weak_basics.rs: //! 样例：Weak<T> 基础 —— downgrade / upgrade / 计数（第 21.2 节）
+ch22/arc_mutex_share.rs: //! 样例：Arc<Mutex<T>> 共享可变计数 + Send/Sync（第 22.3~22.4 节）
+ch22/main.rs: fn main() {
+ch22/move_closure.rs: //! 样例：move 闭包 —— 把数据所有权安全送进线程（第 22.2 节）
+ch22/parallel_sum.rs: //! 样例：实战 —— 并行求和（第 22 章实战任务）
+ch22/spawn_join.rs: //! 样例：spawn 创建线程 + join 等待（第 22.1 节）
+ch22/thread_ext.rs: //! 样例：扩展 —— Instant 耗时对比 + abort 取消 + 元组 move 双数据（第 22 章扩展任务 1~3）
+ch23/command_protocol.rs: //! 样例：所有权随消息转移 —— Command 枚举协议（第 23.1.3 节）
+ch23/main.rs: fn main() {
+ch23/multi_sender.rs: //! 样例：多发送方 + 迭代接收（第 23.1.2 节）
+ch23/one_channel.rs: //! 样例：一对一的管道（第 23.1.1 节）
+ch23/pipeline_chat.rs: //! 样例：实战 —— 流水线 + 简单聊天中心（第 23.4 节 + 本章实战）
+ch23/sync_backpressure.rs: //! 样例：同步 channel —— 有界缓冲与背压（第 23.3、23.4 节）
+ch24/atomic_ledger.rs: //! 样例：实战 —— 账本系统（Atomic 计数器 + Mutex<Vec<Transaction>>）与 CAS（第 24.4~24.5 节）
+ch24/deadlock_prevent.rs: //! 样例：防死锁 —— 统一取锁顺序 + try_lock 非阻塞（第 24.2 节）
+ch24/main.rs: fn main() {
+ch24/mutex_basic.rs: //! 样例：Mutex<T> 基础 —— 互斥与走开的 guard 自动释放（第 24.1.1 节）
+ch24/poisoning.rs: //! 样例：锁中毒（Poisoning）与恢复（第 24.1.2 节）
+ch24/rwlock_cache.rs: //! 样例：RwLock<T> 读写分离 —— 读多写少的配置缓存（第 24.3 节 + 实战任务 4）
+ch25/async_basic.rs: //! 样例：async fn 与 .await 基本形式（第 25.2.1 节）
+ch25/concurrent_join.rs: //! 样例：并发 —— join! 与 join_all（第 25.2.2 节）
+ch25/fetch_timeout.rs: //! 样例：实战 —— 并发抓取 N 个 URL + 超时（第 25.5 节扩展任务 3）
+ch25/main.rs: fn main() {
+ch25/spawn_blocking.rs: //! 样例：spawn_blocking —— CPU 密集任务放进专用线程池（第 25.4.2/25.5 节）
+ch25/spawn_tasks.rs: //! 样例：spawn —— 把任务丢给 runtime（第 25.3 节）
+ch26/books_api.rs: //! 样例：实战 —— 内存版图书 CRUD API（第 26.6 节 + 本章实战）
+ch26/extractors.rs: //! 样例：请求提取器 —— Path / Query / Json（第 26.3 节）
+ch26/hello_http.rs: //! 样例：第一个 Axum 服务 —— Hello, HTTP!（第 26.2 节）
+ch26/json_response.rs: //! 样例：返回 JSON 与状态码（第 26.4 节）
+ch26/main.rs: fn main() {
+ch26/nested_routes.rs: //! 样例：路由分层 —— 同路径多方法 + nest 嵌套路由（第 26.5 节）
+ch27/sqlx_books_api.rs: //! 样例：实战 —— SQLite 持久化图书 API（第 27.6 节 + 本章实战）
+ch27/sqlx_crud.rs: //! 样例：CRUD —— 插入 / 查询 / 更新 / 删除（第 27.4~27.5 节）
+ch27/sqlx_pool_init.rs: //! 样例：连接池与建表迁移（第 27.2~27.3 节）
+ch27/sqlx_query.rs: //! 样例：单条查询 + 可选结果（第 27.4.2 节）
+ch27/sqlx_transaction.rs: //! 样例：事务处理 —— 批量操作原子性（第 27.7 节）
+ch28/auth_flow.rs: //! 样例：实战 —— 完整认证 API（register / login / me / public）
+ch28/auth_middleware.rs: //! 样例：真·中间件 —— 统一日志 before/after（第 28.6 节）
+ch28/jwt_extractor.rs: //! 样例：AuthUser 提取器 —— 类型安全鉴权（第 28.4 节）
+ch28/jwt_issue_verify.rs: //! 样例：JWT 签发 / 验证 / 过期（第 28.3 节）
+ch28/login_bcrypt.rs: //! 样例：登录接口 + bcrypt 密码哈希（第 28.5 节）
+ch29/auth_flow.rs: //! 样例：认证层 —— 注册 / 登录 / 受保护路由（第 29.5 节）
+ch29/db_init.rs: //! 样例：数据层 —— 连接池 + 建表迁移（第 29.3 节）
+ch29/inventory_api.rs: //! 样例：综合实战 —— 完整进销存 API 全链路验证（第 29 章目标）
+ch29/product_crud.rs: //! 样例：商品 CRUD —— 受保护路由 + SQLite 落库（第 29.6 节）
+ch29/sell_transaction.rs: //! 样例：出库 —— 事务 + 条件更新防超卖（第 29.6 节核心）
+ch30/main.rs: fn main() {
+ch31/array_create.rs: // 第31章 样例1：ndarray 数组的创建与基本属性
+ch31/broadcast_dot.rs: // 第31章 样例3：数组级运算、广播与点积
+ch31/main.rs: fn main() {
+ch31/ols_regression.rs: // 第31章 样例4：最小二乘线性回归（基础版）
+ch31/preprocessing.rs: // 第31章 样例5：论文数据预处理套路（mean/std/min/max + z-score + CSV）
+ch31/slice_view.rs: // 第31章 样例2：索引、切片与视图（零拷贝借用）
+ch32/eigen_svd.rs: // 第32章 样例3：对称特征值 / SVD / 病态矩阵稳定性对比
+ch32/lstsq_pca.rs: // 第32章 样例4：SVD 最小二乘回归 + PCA 主成分分析两连
+ch32/main.rs: fn main() {
+ch32/matrix_basics.rs: // 第32章 样例1：动态/静态矩阵构建与基本运算
+ch32/solve_linear.rs: // 第32章 样例2：解线性方程组 Ax = b（论文高频第一问）
+ch33/main.rs: fn main() {
+ch33/monte_carlo_pi.rs: // 第33章 样例2：蒙特卡洛法估算 π（并行随机抽样）
+ch33/par_iter_map.rs: // 第33章 样例3：par_iter / par_iter_mut / into_par_iter 三剑客
+ch33/parallel_fold_reduce.rs: // 第33章 样例1：并行归约与分治 fold（算力管够，正确性为王）
+ch34/line_svg.rs: // 第34章 样例1：一条学术曲线 + 图例 + 网格（SVG 矢量输出）
+ch34/main.rs: fn main() {
+ch34/scatter_heatmap.rs: // 第34章 样例2：散点+回归线（SVG）与热力图（PNG）两个后端
+ch35/c_ffi_sim.rs: // 第35章 样例2：C ABI 编程（ffi 机制模拟）
+ch35/main.rs: fn main() {
+ch35/stat_distributions.rs: // 第35章 样例1：statrs 统计分布工具箱（PDF/CDF/矩/采样）
+ch36/damped_newton.rs: // 第36章 样例2：阻尼牛顿 + Armijo 线搜索（解决初值敏感）
+ch36/main.rs: fn main() {
+ch36/newton_solve.rs: // 第36章 样例1：经典牛顿法解非线性方程组
+ch36/smooth_newton_fb.rs: // 第36章 样例3：Fischer-Burmeister 光滑互补函数与光滑牛顿
+ch37/ad_gradient_jacobian.rs: // 第37章 样例2：多元梯度 与 Jacobian 的自动微分
+ch37/dual_forward_ad.rs: // 第37章 样例1：手写前向自动微分（值+导 二元组）
+ch37/main.rs: fn main() {
+ch38/conjugate_gradient.rs: // 第38章 样例2：手写共轭梯度（CG）解大型三对角系统
+ch38/main.rs: fn main() {
+ch38/triplet_csr.rs: // 第38章 样例1：TriMat(COO) 构建 -> CsMat(CSR) 转换与存储特性
+ch39/euler_rk4.rs: // 第39章 样例1：欧拉 vs RK4 精度对比
+ch39/lorenz_chaos.rs: // 第39章 样例2：Lorenz 混沌系统 — 初值敏感性
+ch39/main.rs: fn main() {
+ch39/verlet_symplectic.rs: // 第39章 样例3：Verlet 辛积分 —— 能量保持（哈密顿系统）
+ch40/attitude_integration.rs: // 第40章 样例2：角速度增量积分姿态（李代数 -> 指数映射）
+ch40/main.rs: fn main() {
+ch40/quaternion_rotation.rs: // 第40章 样例1：四元数旋转 / 互转 / 归一化 / 正交性验证
+ch40/slerp_interp.rs: // 第40章 样例3：Slerp 球面线性插值（姿态动画）
+ch41/graph_traverse.rs: // 第41章 样例1：图的构建与 BFS/DFS 遍历
+ch41/main.rs: fn main() {
+ch41/mst_scc.rs: // 第41章 样例3：最小生成树 / 强连通分量 / 连通分量
+ch41/shortest_path.rs: // 第41章 样例2：Dijkstra / Bellman-Ford 最短路径
+ch42/barcode_h0.rs: // 第42章 样例2：条形码(h0) 思想 —— ε 扫描下的连通分量演化
+ch42/h0_clustering.rs: // 第42章 样例1：0维持续同调（∪族）=== 聚类树
+ch42/main.rs: fn main() {
+ch43/main.rs: fn main() {
+ch43/sphere_tangent.rs: // 第43章 样例2：流形局部建模 —— S²切向量 / 环面参数化
+ch43/winding_number.rs: // 第43章 样例1：绕数（Winding Number）= 圆的映射度（Degree）
+ch44/main.rs: fn main() {
+ch44/retained_ui.rs: // 第44章 样例：状态驱动(保留模式) UI 最小模型

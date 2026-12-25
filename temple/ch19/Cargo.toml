@@ -1,0 +1,29 @@
+[package]
+name = "ch19"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第19章 智能指针
+
+[[bin]]
+name = "box_basics"
+path = "box_basics.rs"
+
+[[bin]]
+name = "rc_shared"
+path = "rc_shared.rs"
+
+[[bin]]
+name = "refcell_interior"
+path = "refcell_interior.rs"
+
+[[bin]]
+name = "deref_drop"
+path = "deref_drop.rs"
+
+[[bin]]
+name = "rc_refcell_tree"
+path = "rc_refcell_tree.rs"
+
+[dependencies]

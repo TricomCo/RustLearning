@@ -1,0 +1,29 @@
+[package]
+name = "ch15"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第15章 错误处理
+
+[[bin]]
+name = "result_basics"
+path = "result_basics.rs"
+
+[[bin]]
+name = "error_propagation"
+path = "error_propagation.rs"
+
+[[bin]]
+name = "unwrap_expect"
+path = "unwrap_expect.rs"
+
+[[bin]]
+name = "custom_error"
+path = "custom_error.rs"
+
+[[bin]]
+name = "config_reader"
+path = "config_reader.rs"
+
+[dependencies]

@@ -1,0 +1,31 @@
+[package]
+name = "ch31"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第31章 科学计算基石：ndarray 数值数组
+
+[[bin]]
+name = "array_create"
+path = "array_create.rs"
+
+[[bin]]
+name = "slice_view"
+path = "slice_view.rs"
+
+[[bin]]
+name = "broadcast_dot"
+path = "broadcast_dot.rs"
+
+[[bin]]
+name = "ols_regression"
+path = "ols_regression.rs"
+
+[[bin]]
+name = "preprocessing"
+path = "preprocessing.rs"
+
+[dependencies]
+ndarray = "0.17"
+rand = "0.10"

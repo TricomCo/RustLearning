@@ -1,0 +1,18 @@
+[package]
+name = "ch37"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第37章 自动微分：前向 AD 与验证
+
+[[bin]]
+name = "dual_forward_ad"
+path = "dual_forward_ad.rs"
+
+[[bin]]
+name = "ad_gradient_jacobian"
+path = "ad_gradient_jacobian.rs"
+
+[dependencies]
+nalgebra = "0.35"

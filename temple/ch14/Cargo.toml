@@ -1,0 +1,29 @@
+[package]
+name = "ch14"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第14章 trait对象与多态
+
+[[bin]]
+name = "static_vs_dynamic"
+path = "static_vs_dynamic.rs"
+
+[[bin]]
+name = "dyn_box_why"
+path = "dyn_box_why.rs"
+
+[[bin]]
+name = "impl_trait"
+path = "impl_trait.rs"
+
+[[bin]]
+name = "make_shape"
+path = "make_shape.rs"
+
+[[bin]]
+name = "animal_sounds"
+path = "animal_sounds.rs"
+
+[dependencies]

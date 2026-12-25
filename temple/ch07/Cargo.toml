@@ -1,0 +1,29 @@
+[package]
+name = "ch07"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第7章 生命周期
+
+[[bin]]
+name = "longest_basic"
+path = "longest_basic.rs"
+
+[[bin]]
+name = "elision"
+path = "elision.rs"
+
+[[bin]]
+name = "struct_lifetime"
+path = "struct_lifetime.rs"
+
+[[bin]]
+name = "static_demo"
+path = "static_demo.rs"
+
+[[bin]]
+name = "lifetime_pitfalls"
+path = "lifetime_pitfalls.rs"
+
+[dependencies]

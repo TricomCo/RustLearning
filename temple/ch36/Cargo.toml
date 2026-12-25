@@ -1,0 +1,22 @@
+[package]
+name = "ch36"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第36章 数值优化与牛顿法族
+
+[[bin]]
+name = "newton_solve"
+path = "newton_solve.rs"
+
+[[bin]]
+name = "damped_newton"
+path = "damped_newton.rs"
+
+[[bin]]
+name = "smooth_newton_fb"
+path = "smooth_newton_fb.rs"
+
+[dependencies]
+nalgebra = "0.35"

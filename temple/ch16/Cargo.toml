@@ -1,0 +1,29 @@
+[package]
+name = "ch16"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第16章 文件系统与IO
+
+[[bin]]
+name = "read_file"
+path = "read_file.rs"
+
+[[bin]]
+name = "write_file"
+path = "write_file.rs"
+
+[[bin]]
+name = "dir_ops"
+path = "dir_ops.rs"
+
+[[bin]]
+name = "path_meta"
+path = "path_meta.rs"
+
+[[bin]]
+name = "file_wordcount"
+path = "file_wordcount.rs"
+
+[dependencies]

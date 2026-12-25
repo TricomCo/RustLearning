@@ -1,0 +1,29 @@
+[package]
+name = "ch17"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第17章 模块系统crate与发布
+
+[[bin]]
+name = "mod_inline"
+path = "mod_inline.rs"
+
+[[bin]]
+name = "visibility"
+path = "visibility.rs"
+
+[[bin]]
+name = "use_paths"
+path = "use_paths.rs"
+
+[[bin]]
+name = "reexport"
+path = "reexport.rs"
+
+[[bin]]
+name = "wordcount_modules"
+path = "wordcount_modules.rs"
+
+[dependencies]

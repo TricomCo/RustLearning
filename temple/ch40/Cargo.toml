@@ -1,0 +1,22 @@
+[package]
+name = "ch40"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第40章 李群李代数与刚体姿态：SO(3)/四元数
+
+[[bin]]
+name = "quaternion_rotation"
+path = "quaternion_rotation.rs"
+
+[[bin]]
+name = "attitude_integration"
+path = "attitude_integration.rs"
+
+[[bin]]
+name = "slerp_interp"
+path = "slerp_interp.rs"
+
+[dependencies]
+nalgebra = "0.35"

@@ -1,0 +1,29 @@
+[package]
+name = "ch06"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第6章 引用与借用
+
+[[bin]]
+name = "borrow_basics"
+path = "borrow_basics.rs"
+
+[[bin]]
+name = "immutable_borrow"
+path = "immutable_borrow.rs"
+
+[[bin]]
+name = "mutable_borrow"
+path = "mutable_borrow.rs"
+
+[[bin]]
+name = "dangle_guard"
+path = "dangle_guard.rs"
+
+[[bin]]
+name = "borrow_challenges"
+path = "borrow_challenges.rs"
+
+[dependencies]

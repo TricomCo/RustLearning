@@ -1,0 +1,21 @@
+[package]
+name = "ch39"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第39章 常微分方程与动力系统模拟
+
+[[bin]]
+name = "euler_rk4"
+path = "euler_rk4.rs"
+
+[[bin]]
+name = "lorenz_chaos"
+path = "lorenz_chaos.rs"
+
+[[bin]]
+name = "verlet_symplectic"
+path = "verlet_symplectic.rs"
+
+[dependencies]

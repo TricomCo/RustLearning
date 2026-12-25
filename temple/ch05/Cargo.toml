@@ -1,0 +1,29 @@
+[package]
+name = "ch05"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第5章 所有权深度讲解
+
+[[bin]]
+name = "memory_stack_heap"
+path = "memory_stack_heap.rs"
+
+[[bin]]
+name = "copy_vs_move"
+path = "copy_vs_move.rs"
+
+[[bin]]
+name = "move_function"
+path = "move_function.rs"
+
+[[bin]]
+name = "return_ref_error"
+path = "return_ref_error.rs"
+
+[[bin]]
+name = "pitfall8"
+path = "pitfall8.rs"
+
+[dependencies]

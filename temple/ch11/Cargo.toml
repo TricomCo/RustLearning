@@ -1,0 +1,29 @@
+[package]
+name = "ch11"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第11章 迭代器与闭包
+
+[[bin]]
+name = "iterator_basics"
+path = "iterator_basics.rs"
+
+[[bin]]
+name = "adapters"
+path = "adapters.rs"
+
+[[bin]]
+name = "closure_capture"
+path = "closure_capture.rs"
+
+[[bin]]
+name = "stats_pipeline"
+path = "stats_pipeline.rs"
+
+[[bin]]
+name = "wordfreq_iter"
+path = "wordfreq_iter.rs"
+
+[dependencies]

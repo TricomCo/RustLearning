@@ -1,0 +1,19 @@
+[package]
+name = "ch38"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# 第38章 稀疏矩阵与大规模线性求解
+
+[[bin]]
+name = "triplet_csr"
+path = "triplet_csr.rs"
+
+[[bin]]
+name = "conjugate_gradient"
+path = "conjugate_gradient.rs"
+
+[dependencies]
+sprs = "0.11"
+nalgebra = "0.35"

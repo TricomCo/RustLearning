@@ -1,0 +1,26 @@
+[package]
+name = "ch21"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第21章 Weak 弱引用与循环引用
+# 4 个样例：Weak 基础 / Rc 循环泄漏演示 / 树父指针 / 实战 attach 二叉树
+
+[[bin]]
+name = "weak_basics"
+path = "weak_basics.rs"
+
+[[bin]]
+name = "cycle_leak"
+path = "cycle_leak.rs"
+
+[[bin]]
+name = "tree_parent"
+path = "tree_parent.rs"
+
+[[bin]]
+name = "tree_attach"
+path = "tree_attach.rs"
+
+[dependencies]

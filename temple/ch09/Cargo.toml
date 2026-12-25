@@ -1,0 +1,33 @@
+[package]
+name = "ch09"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+# temple 样例库 第9章 字符串与切片
+
+[[bin]]
+name = "string_str"
+path = "string_str.rs"
+
+[[bin]]
+name = "string_build"
+path = "string_build.rs"
+
+[[bin]]
+name = "string_index"
+path = "string_index.rs"
+
+[[bin]]
+name = "slice_demo"
+path = "slice_demo.rs"
+
+[[bin]]
+name = "string_api"
+path = "string_api.rs"
+
+[[bin]]
+name = "word_count"
+path = "word_count.rs"
+
+[dependencies]
