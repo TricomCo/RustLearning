@@ -80,7 +80,7 @@ fn main() {
 
     // ---- 与科学计算管线的配合：数据在模型，渲染层只读 ---- 
     println!("\n-- 科学计算 -> UI 显示 (对应 44.6 管线) --");
-    let data = vec![1.0, 1.8, 3.4, 2.1, 4.2]; // 如 ch31 ndarray 输出
+    let data = [1.0, 1.8, 3.4, 2.1, 4.2]; // 如 ch31 ndarray 输出
     let rows: String = data
         .iter()
         .map(|v| "█".repeat((v * 3.0) as usize))

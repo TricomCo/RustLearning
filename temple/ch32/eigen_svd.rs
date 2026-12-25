@@ -30,7 +30,7 @@ fn main() {
     // 重构 A = U[:, :2] * diag(s) * V^T
     let ut = u.columns(0, s.len()); // 3x2 截断
     let sil = DMatrix::<f64>::from_diagonal(&s);
-    let recon = &ut * &sil * &vt;
+    let recon = ut * &sil * &vt;
     let recon_err = (recon - &a_mat).norm();
     println!("重构误差: {recon_err}");
     assert!(recon_err < 1e-10);

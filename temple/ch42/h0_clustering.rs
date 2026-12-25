@@ -5,7 +5,7 @@ use petgraph::unionfind::UnionFind;
 
 /// 0 维持续同调：输入权重边，返回每个成功合并的出生距离
 /// （死亡 = Infinity，因为单连通后不再消失；更精确可按层次树记 death）
-fn h0_births(n: usize, edges: &mut Vec<(usize, usize, f64)>) -> Vec<f64> {
+fn h0_births(n: usize, edges: &mut [(usize, usize, f64)]) -> Vec<f64> {
     edges.sort_by(|a, b| a.2.partial_cmp(&b.2).unwrap());
     let mut uf = UnionFind::new(n);
     let mut births = Vec::new();
@@ -22,7 +22,7 @@ fn h0_manual(n: usize, edges: &[(usize, usize, f64)]) -> Vec<f64> {
     let mut es: Vec<_> = edges.to_vec();
     es.sort_by(|a, b| a.2.partial_cmp(&b.2).unwrap());
     let mut parent: Vec<usize> = (0..n).collect();
-    fn find(parent: &mut Vec<usize>, x: usize) -> usize {
+    fn find(parent: &mut [usize], x: usize) -> usize {
         let mut r = x;
         while parent[r] != r {
             r = parent[r];

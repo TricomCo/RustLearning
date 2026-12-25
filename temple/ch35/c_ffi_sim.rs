@@ -63,6 +63,12 @@ fn main() {
 }
 
 /// 指针式 in-place 修改（等价 C 的 `void normalize(struct CPoint *p)`）
+///
+/// # Safety
+///
+/// - `p` 必须要么是空指针，要么指向一个**可写、已初始化、对齐良好**的 `CPoint`；
+/// - 调用期间该 `CPoint` 不能有别的别名在用（`&`/`&mut` 同时存在就是 UB）；
+/// - 函数内部对空指针直接返回，但**不做**其它有效性校验。
 #[unsafe(no_mangle)]
 pub unsafe extern "C" fn c_normalize_inplace(p: *mut CPoint) {
     // 裸指针解引用：显式 unsafe 块（Rust 2024 中 `unsafe extern fn` 函数体

@@ -44,8 +44,11 @@ pub fn issue_token(username: &str, ttl_secs: usize) -> Result<String, jsonwebtok
 }
 
 pub fn verify_token(token: &str) -> Result<Claims, jsonwebtoken::errors::Error> {
-    let mut val = Validation::default();
-    val.leeway = 0;
+    // leeway = 0：严格拒绝已过期 token（库默认给 60s 宽松期）
+    let val = Validation {
+        leeway: 0,
+        ..Validation::default()
+    };
     let data = decode::<Claims>(token, &DecodingKey::from_secret(SECRET).expect("HS256 密钥非空"), &val)?;
     Ok(data.claims)
 }

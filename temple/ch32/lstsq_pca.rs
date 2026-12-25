@@ -86,7 +86,7 @@ fn main() {
             centered[(i, j)] -= mj;
         }
     }
-    let proj = &centered * &main_axis;
+    let proj = &centered * main_axis;
     println!("一维投影坐标: [{:.2}, {:.2}, ...]", proj[0], proj[1]);
     assert!(proj.len() == data.nrows());
 

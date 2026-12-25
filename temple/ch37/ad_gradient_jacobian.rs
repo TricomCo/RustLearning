@@ -37,7 +37,7 @@ impl MDual {
         MDual { v: self.v * rhs.v, seed }
     }
     fn gradient(&self) -> Vec<f64> {
-        let max = self.seed.keys().map(|&k| k).max().unwrap_or(0) + 1;
+        let max = self.seed.keys().copied().max().unwrap_or(0) + 1;
         (0..max).map(|k| *self.seed.get(&k).unwrap_or(&0.0)).collect()
     }
 }

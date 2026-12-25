@@ -78,14 +78,13 @@ fn main() {
 - **`.detach_and_log_err(cx)`**：`open_window` 返回 `Result`，`detach` 后把错误转成日志。想自己处理就用 `?`（那 `run` 的闭包得能返回 Result）。
 - **`cx.activate(true)`** 决定窗口是否立刻获得焦点——少这一句常见的表现是"窗口开了但在后面"。
 
-> ⚠️ **实测坑（2026-12 现状，必读）**：`gpui 0.3.0` 依赖两个**尚未进 stable 的 std 特性**——`gpui-macros` 用了 `str::trim_prefix`（报 `E0658: trim_prefix_suffix`），`gpui` 本体用了 `DropGuard`（报 `E0658: drop_guard`）。所以 **rustc 1.99 stable 编不过**，必须用 nightly：
+> ⚠️ **工具链要求（实测结论）**：`gpui 0.3.0` 用了两个**尚未进 stable 的 std 特性**——`gpui-macros` 的 `str::trim_prefix`（`E0658: trim_prefix_suffix`）和 `gpui` 本体的 `DropGuard`（`E0658: drop_guard`）。所以：
 >
-> ```bash
-> rustup toolchain install nightly
-> cd 你的工程 && cargo +nightly run
-> ```
+> - **rustc 1.99 stable：编不过**（卡在依赖里，不是你的代码问题）；
+> - **nightly 1.103.0：本章 44.2 / 44.3 / 44.5 三段代码全部 `cargo +nightly build` 通过**（0 warning）；
+> - 装不上 nightly 多半是网络，走镜像：`$env:RUSTUP_DIST_SERVER="https://rsproxy.cn"; rustup toolchain install nightly`，之后 `cargo +nightly run`。
 >
-> 用 stable 硬顶只有一条脏路：把 `gpui-macros` 用 `[patch.crates-io]` 换成本地副本改掉 `trim_prefix`；但 `gpui` 本体那三处 `drop_guard` 也要改，工作量不值当。等这两个特性进 stable（或 gpui 换掉它们）后即可回到 stable，届时本段会失效——**以 `cargo build` 的真实结果为准**。
+> 这两个特性进 stable（或 gpui 换掉它们）之后可回到 stable —— **以 `cargo build` 的真实结果为准**，别信任何教程的"直接 cargo run"。
 
 ---
 
