@@ -42,7 +42,7 @@ RustLearning/
 - **Rust 稳定版 ≥ 1.85**（工作区使用 `edition = "2024"`）
 - 自动拉取第三方依赖（ndarray、nalgebra、tokio、axum、sqlx、plotters 等），首次运行需要联网
 - 验证脚本为 PowerShell（Windows 可直接双击终端运行）；Linux/macOS 可用 `pwsh` 或 `cargo` 命令手动执行
-- ch44（GPUI 界面开发）需要图形桌面环境，无头服务器上可以先跳过该章的 GUI 样例
+- ch44（GPUI 界面开发）：仓库内样例为纯 Rust 实现的保留模式 UI 状态驱动模型（与 GPUI 的 Model/View/Element/notify 链路一一对应），不依赖外部 GUI crate，可在命令行直接运行；若需在真实项目中对接 Zed gpui 框架（git 依赖），需另行配置图形环境
 
 > 📌 **依赖版本基线**：全部以 `temple/chNN/Cargo.toml` 为准（2026-12-25 升级后的实际基线：nalgebra 0.35、ndarray 0.17、statrs 0.19、rand 0.10、petgraph 0.8、sprs 0.11、sqlx 0.9、jsonwebtoken 12、bcrypt 0.19、axum 0.8、tokio 1.x、plotters 0.3.7、rayon 1.12）。**不要在文档里单独改版本号**——要升就升 `Cargo.toml`，然后重跑 `test_all.ps1` 与 `audit_docs.ps1`，全绿再把版本写回文档。
 >
@@ -115,7 +115,7 @@ cd temple
 | 检查项 | 状态 |
 |--------|------|
 | 全书样例编译 | 44 crate / 177 个 `[[bin]]`，`cargo build --workspace` **0 error** |
-| 静态检查 | `cargo clippy --workspace --all-targets` **0 error / 10 类 warning**（`clippy --fix` 可全清，属风格问题） |
+| 静态检查 | `cargo clippy --workspace --all-targets` **0 error / 0 warning**（告警已于 2026-12-25 全部清零） |
 | 样例运行断言 | `test_all.ps1` 逐个 `cargo run` 177 个样例，**PASS=177 FAIL=0** |
 | 文档↔样例一致性 | `audit_docs.ps1` 44/44 章 `missing = 0` |
 | 每章样例索引 | 44/44 章齐全，与 Cargo.toml bin 声明一致 |
@@ -135,6 +135,7 @@ cd temple
 
 ---
 
-## 📄 License
+## 📄 许可证与参考说明
 
-本项目以 **MIT License 或 Apache-2.0** 双许可证方式开源（最终选择与 LICENSE 文件在发布前确认后补充）。
+- 本项目文档与样例代码均以 **MIT License** 开源，详见根目录 [LICENSE](LICENSE)。
+- 章节知识体系的编排参考了官方 *The Rust Programming Language*（The Book）与 Rust 标准库文档，正文讲解与全部样例均为独立编写。
